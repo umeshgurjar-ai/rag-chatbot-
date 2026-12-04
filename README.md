@@ -35,4 +35,4 @@ streamlit run app.py
 
 - The knowledge base is 5 sample policy rules written in `app.py`; next step is loading a real policy PDF or text file.
 - The vector index is in memory and is rebuilt on every start.
-- No automated evaluation yet; planned: a test set of paraphrased questions scored with hit-rate and MRR, as done in my [FAQ bot project](https://github.com/umeshgurjar914042-creator/capstone-faq-bot).
+- No automated evaluation yet; planned: a test set of paraphrased questions scored with hit-rate and MRR, as done in my [FAQ bot project](https://github.com/umeshgurjar-ai/capstone-faq-bot).
